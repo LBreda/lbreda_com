@@ -16,34 +16,36 @@ show_title: false
 
         <x-box title="Analysis and Design">
             <x-p>
-                Do you have a problem or a process that you believe could be simplified using some software?
+                A complicated process, repetitive tasks, information that's difficult to manage: good software
+                can often make everyday work simpler.
             </x-p>
             <x-p>
-                I'll work with you to analyze the issue, to create a solution that satisfies you, either
-                using available software or developing a custom one.
+                I'll work with you to understand your needs and find the right solution, choosing from
+                existing tools or designing a new one.
             </x-p>
             <x-p>
-                I have more than ten years of experience in analyzing industrial and bureaucratic processes in order to
-                computerize them, and I offer you all of it.
+                I bring over ten years of experience in digitizing industrial and administrative processes.
             </x-p>
         </x-box>
 
         <x-box title="Software Development">
             <x-p>
-                If a web-based software is the solution you're looking for, and you can't find it on the market, I can create it for you.
+                I build web applications with the people who will use them and the work they need to do in mind.
             </x-p>
             <x-p>
-                I have a long experience in developing web applications, and I use state-of-the-art technologies
-                to create well-documented and easy to maintain software. I'm also experienced in developing
-                mobile friendly web applications.
+                My experience in web development helps me create well-documented software that's easy to use
+                on computers and mobile devices, and easy to maintain over time.
             </x-p>
         </x-box>
 
         <x-box title="Consulting">
             <x-p>
-                If you need IT consulting in managing a project, I can help you. I can organize
-                your ideas, plan processes, create documentation, and assist your team in
-                the most delicate operations.
+                Do you have an IT project to start or move forward? I can help you clarify your ideas,
+                plan the work and prepare the necessary documentation.
+            </x-p>
+            <x-p>
+                I also support your team through the more challenging tasks, helping you approach them
+                with greater clarity and decide how to proceed.
             </x-p>
         </x-box>
     </div>

@@ -16,34 +16,37 @@ show_title: false
 
         <x-box title="Analisi e progettazione">
             <x-p>
-                Hai un problema o un processo che pensi possa essere semplificato con un software?
+                Un processo complicato, attività ripetitive, informazioni difficili da gestire: spesso un buon
+                software può semplificare il lavoro di ogni giorno.
             </x-p>
             <x-p>
-                Mi occupo di analizzare con te la questione, per elaborare una soluzione che ti soddisfi, sia
-                utilizzando software presente sul mercato che realizzandone di apposito.
+                Analizzo con te le tue esigenze e ti aiuto a trovare la soluzione più adatta, scegliendo tra gli
+                strumenti già disponibili o progettandone uno nuovo.
             </x-p>
             <x-p>
-                Ho piú di dieci anni di esperienza nell'analisi di processi industriali e burocratici al fine di
-                informatizzarli, e posso metterli al tuo servizio.
+                Porto con me oltre dieci anni di esperienza nell'informatizzazione di processi industriali e burocratici.
             </x-p>
         </x-box>
 
         <x-box title="Realizzazione di software">
             <x-p>
-                Se un software web-based è la soluzione che cerchi, e non lo trovi sul mercato, posso realizzarlo per te.
+                Realizzo applicazioni web pensate per le persone che le useranno
+                e per il lavoro che dovranno svolgere.
             </x-p>
             <x-p>
-                Ho una lunga esperienza nella realizzazione di applicativi web, e utilizzo tecnologie allo stato dell'arte
-                per produrre software di qualità, ben documentato, facile da manutenere in futuro e facile da usare
-                tanto su PC quanto su dispositivi mobili.
+                La mia esperienza nello sviluppo web mi permette di creare software facile da usare su computer e
+                dispositivi mobili, ben documentato e semplice da mantenere nel tempo.
             </x-p>
         </x-box>
 
         <x-box title="Consulenza">
             <x-p>
-                Se hai bisogno di consulenza informatica nel gestire un progetto, posso aiutarti. Posso mettere ordine
-                nelle tue idee, pianificare i processi, produrre la documentazione, assistere il tuo team nelle
-                operazioni piú delicate.
+                Hai un progetto informatico da avviare o portare avanti? Posso aiutarti a mettere a fuoco le idee,
+                pianificare il lavoro e preparare la documentazione necessaria.
+            </x-p>
+            <x-p>
+                Affianco anche il tuo team nelle attività più delicate, per affrontarle con maggiore chiarezza e
+                scegliere come procedere.
             </x-p>
         </x-box>
     </div>
