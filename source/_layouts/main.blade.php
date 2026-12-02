@@ -25,14 +25,14 @@
 </head>
 <body>
 <div id="page-container">
-    <nav class="sticky top-0 x-50 bg-primary text-white" x-data="{ isMobileMenuShowing: false }">
+    <nav class="site-nav sticky top-0 bg-primary text-white" x-data="{ isMobileMenuShowing: false }">
         <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
             <div class="relative flex items-center justify-between h-16">
                 <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
                     <!-- Mobile menu button-->
                     <button x-on:click="isMobileMenuShowing = !isMobileMenuShowing" type="button"
-                            class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white"
-                            aria-controls="mobile-menu" aria-expanded="false">
+                            class="inline-flex items-center justify-center"
+                            aria-controls="mobile-menu" :aria-expanded="isMobileMenuShowing.toString()">
                         <span class="sr-only">Open main menu</span>
                         <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
                              stroke="currentColor" aria-hidden="true">
@@ -62,7 +62,7 @@
         </div>
 
         <!-- Mobile menu, show/hide based on menu state. -->
-        <div class="sm:hidden" id="mobile-menu" x-show="isMobileMenuShowing" x-transition>
+        <div class="sm:hidden" id="mobile-menu" x-cloak x-show="isMobileMenuShowing" x-transition>
             <div class="px-2 pt-2 pb-3 space-y-1">
                 @include("_partials.{$page->language}.menu")
             </div>
@@ -70,7 +70,7 @@
     </nav>
 
     @if($page->show_title ?? true)
-        <div class="bg-secondary">
+        <div class="page-heading">
             <div class="container mx-auto h-32 flex flex-wrap content-evenly items-center px-2">
                 <div class="flex content-end">
                     <h2 class="sm:text-7xl text-2xl">

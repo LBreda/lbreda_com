@@ -1,11 +1,11 @@
-<div class="flex flex-col box-content my-4 shadow-lg rounded-b-xl ">
-    <div class="flex items-center bg-primary text-white px-4 rounded-t-xl h-12">
+<div class="site-card flex flex-col my-4">
+    <div class="site-card-heading flex items-center">
         <h3 class="text-xl">{{ $title }}</h3>
     </div>
     @if($image ?? false)
-        <img src="{{ $image }}" alt="{{ $imageAlt }}" class="w-full">
+        <img src="{{ $image }}" alt="{{ $imageAlt }}">
     @endif
-    <div class="flex-grow p-4">
+    <div class="site-card-body flex-grow">
         {{ $slot }}
     </div>
 </div>
